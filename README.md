@@ -1,9 +1,10 @@
 <div align="center">
 
-  # Hi, I'm Nguyen Hoang Nam 👋
-  **AI / ML Research Engineer in Training** · Da Nang University of Science and Technology
+  # Nguyen Hoang Nam
+  **AI / ML Research Engineer in Training**
+  <sub>Da Nang University of Science and Technology · Da Nang, Viet Nam</sub>
 
-  <br/>
+  <br/><br/>
 
   <a href="mailto:nhnam.nguyen.vn@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -14,22 +15,28 @@
   <a href="https://huggingface.co/hoangnam12332">
     <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
 
 </div>
 
 ---
 
-### 🔬 Currently Exploring
-- **First-principles ML & Deep Learning:** Understanding mathematical derivations, optimization dynamics (e.g., gradient boosted decision trees / XGBoost internals), and bias–variance trade-offs.
-- **Reinforcement Learning & Vision:** Studying policies, CNN architectures, and Vision Transformers (ViT).
-- **Reproducible AI Pipelines:** Separating clean source code (GitHub) from versioned models & datasets (Hugging Face).
+### 🔬 Research Focus & Current Study
+- **First-principles Machine Learning:** Mathematical derivations, optimization dynamics, bias–variance trade-offs, and gradient boosted decision trees (XGBoost internals).
+- **Deep Learning & Reinforcement Learning:** Policies, CNN architectures, and Vision Transformers (ViT).
+- **Reproducible ML Engineering:** Separating clean source code (GitHub) from versioned model weights and datasets (Hugging Face).
 
 ---
 
-### 🧠 ML, Research & Core Languages
+### 📌 Selected Projects
+| Project | Description | Code | Hugging Face |
+| :--- | :--- | :---: | :---: |
+| **Pima Indians Diabetes** | End-to-end binary classification with KNN, GridSearchCV (ROC-AUC), FastAPI & static Next.js | [GitHub](https://github.com/NamNguyenHoangVn/pima-diabetes-classification) | [Model](https://huggingface.co/hoangnam12332/pima-diabetes-knn) · [Dataset](https://huggingface.co/datasets/hoangnam12332/pima-indians-diabetes) |
+| **Titanic Survival Prediction** | Tabular classification focusing on EDA, preprocessing, and feature engineering | [GitHub](https://github.com/NamNguyenHoangVn/titanic-survival-prediction) | — |
+| **ML Pipeline Template** | Reusable baseline template for tabular classification and regression (5-fold CV) | [GitHub](https://github.com/NamNguyenHoangVn/ml-pipeline-template) | — |
+
+---
+
+### 🧠 ML, Data & Core Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
@@ -41,7 +48,12 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-### 🚀 Prototyping & Deployment Stack
+### 🚀 Prototyping & Deployment
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+</p>
