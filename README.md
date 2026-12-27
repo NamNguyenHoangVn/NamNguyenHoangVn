@@ -1,5 +1,47 @@
 <div align="center">
 
+<h1>Nguyen Hoang Nam</h1>
+<p><strong>AI / ML Student</strong> · Da Nang University of Science and Technology</p>
+<p>Focused on classical machine learning, clean experiments, and reproducible pipelines.</p>
+
+<p>
+  <a href="mailto:nhnam.nguyen.vn@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/hoang-nam-nguyen-80112b444/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://huggingface.co/hoangnam12332">
+    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  </a>
+</p>
+
+</div>
+
+<hr />
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ML & Data</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+        <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" />
+        <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Deployment & Tools</h3>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="<div align="center">
+
   # Nguyen Hoang Nam
   **AI / ML Research Engineer in Training**
   <sub>Da Nang University of Science and Technology · Da Nang, Viet Nam</sub>
